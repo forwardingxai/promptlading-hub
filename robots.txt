@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://promptlading.com/tools/sitemap.xml
