@@ -1,6 +1,10 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/tools", "destination": "https://tools.promptlading.com/", "permanent": false },
+    { "source": "/tools/:path*", "destination": "https://tools.promptlading.com/:path*", "permanent": false }
+  ],
   "rewrites": [
     { "source": "/briefing", "destination": "https://fw-ai-briefing.vercel.app/briefing" },
     { "source": "/briefing/:path*", "destination": "https://fw-ai-briefing.vercel.app/briefing/:path*" }
