@@ -27,6 +27,7 @@ export default async function handler(req, res) {
     if (!path || !path.startsWith('/')) continue;
     rows.push({
       sid: e.sid, pv: e.pv, path, kind: e.kind,
+      site: host.toLowerCase().replace(/:\d+$/, '').replace(/^www\./, '').slice(0, 60), // 받은 사이트 주소 — 여러 사이트가 한 표에 넣어서(2026-12-14)
       dev: e.dev === 'mobile' ? 'mobile' : 'pc',
       vw: num(e.vw, 0, 10000),
       label: str(e.label, 80),
